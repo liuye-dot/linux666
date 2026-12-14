@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://vboxuser.github.io/linux666/sitemap.xml
