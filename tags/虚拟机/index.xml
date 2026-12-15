@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>虚拟机 on 我的个人博客</title><link>https://liuye-dot.github.io/linux666/tags/%E8%99%9A%E6%8B%9F%E6%9C%BA/</link><description>Recent content in 虚拟机 on 我的个人博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://liuye-dot.github.io/linux666/tags/%E8%99%9A%E6%8B%9F%E6%9C%BA/index.xml" rel="self" type="application/rss+xml"/><item><title>实验一：Linux 安装及基本命令练习</title><link>https://liuye-dot.github.io/linux666/posts/experiment-1/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://liuye-dot.github.io/linux666/posts/experiment-1/</guid><description>&lt;h2 id="一实验目的"&gt;一、实验目的&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;掌握虚拟机软件（Oracle VirtualBox）的基本使用方法，熟悉 Linux（Ubuntu）操作系统的安装流程；&lt;/li&gt;
+&lt;li&gt;学会通过克隆 / 导入导出方式快速部署第二台 Linux 虚拟机；&lt;/li&gt;
+&lt;li&gt;掌握使用 SSH 命令在两台 Linux 虚拟机之间进行远程连接；&lt;/li&gt;
+&lt;li&gt;熟悉目录查看、切换、列表等基本命令。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="二实验内容与步骤"&gt;二、实验内容与步骤&lt;/h2&gt;
+&lt;h3 id="1-安装虚拟机软件并新建第一台虚拟机"&gt;1. 安装虚拟机软件并新建第一台虚拟机&lt;/h3&gt;
+&lt;p&gt;在 VirtualBox 中新建 Linux 虚拟机，客户机操作系统选择 Ubuntu，分配内存、处理器与硬盘资源，挂载 ISO 镜像完成系统安装，安装完成后登录进入 Ubuntu 桌面。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="图1-1 VirtualBox 中第一台虚拟机 LINUX 的配置信息" decoding="async" loading="lazy" src="../../images/exp1-1.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图1-1　VirtualBox 中第一台虚拟机 LINUX 的配置信息&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;图1-1 为 Oracle VirtualBox 管理器界面，明细页显示客户机操作系统为 Ubuntu 20.10（64-bit），内存大小 11113 MB，处理器 14 个，SATA 硬盘为 LINUX.vdi（普通，331.34 GB），虚拟机处于正在运行状态。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="图1-2 登录进入 Ubuntu 桌面" decoding="async" loading="lazy" src="../../images/exp1-2.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图1-2　登录进入 Ubuntu 桌面&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;图1-2 为登录后的 Ubuntu 图形桌面，当前用户为 vboxuser，桌面左侧显示主目录、回收站、test、grep 等图标，表明系统已成功安装并登录进入图形环境。&lt;/p&gt;
+&lt;h3 id="2-配置网络并验证第一台虚拟机"&gt;2. 配置网络并验证第一台虚拟机&lt;/h3&gt;
+&lt;p&gt;登录后打开终端，使用 &lt;code&gt;ip addr&lt;/code&gt;、&lt;code&gt;hostname -I&lt;/code&gt; 查看本机 IP 地址；使用 &lt;code&gt;ping -c 4 www.baidu.com&lt;/code&gt; 测试外网连通性；通过 &lt;code&gt;systemctl status sshd&lt;/code&gt; 查看 SSH 服务是否处于运行状态。&lt;/p&gt;</description></item></channel></rss>

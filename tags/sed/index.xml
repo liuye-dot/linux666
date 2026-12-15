@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Sed on 我的个人博客</title><link>https://liuye-dot.github.io/linux666/tags/sed/</link><description>Recent content in Sed on 我的个人博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://liuye-dot.github.io/linux666/tags/sed/index.xml" rel="self" type="application/rss+xml"/><item><title>实验二：Linux 文件管理及文件过滤实践</title><link>https://liuye-dot.github.io/linux666/posts/experiment-2/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://liuye-dot.github.io/linux666/posts/experiment-2/</guid><description>&lt;h2 id="一实验目的"&gt;一、实验目的&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;掌握 Linux 下文件的创建、复制、移动、删除、链接等管理操作；&lt;/li&gt;
+&lt;li&gt;熟悉 Vim 编辑器的进入、编辑、保存、查找与替换；&lt;/li&gt;
+&lt;li&gt;掌握 grep、sed、awk 及正则表达式、管道的基本用法，能够组合这些工具对文本文件进行查看、检索、过滤与统计。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="二实验内容与步骤"&gt;二、实验内容与步骤&lt;/h2&gt;
+&lt;h3 id="1-文件管理操作"&gt;1. 文件管理操作&lt;/h3&gt;
+&lt;p&gt;在主目录下创建 &lt;code&gt;file_experiment&lt;/code&gt; 实验目录及 &lt;code&gt;dir1&lt;/code&gt;、&lt;code&gt;dir2&lt;/code&gt;、&lt;code&gt;dir3&lt;/code&gt; 子目录，创建 &lt;code&gt;file1.txt&lt;/code&gt;、&lt;code&gt;file2.txt&lt;/code&gt;、&lt;code&gt;file3.log&lt;/code&gt; 测试文件并写入内容；随后完成文件复制、目录递归复制与移动（重命名），使用 tree 查看最终目录结构。&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;mkdir -p file_experiment/&lt;span style="color:#f92672"&gt;{&lt;/span&gt;dir1,dir2,dir3&lt;span style="color:#f92672"&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;ls -R
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;touch file1.txt file2.txt file3.log
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;echo &lt;span style="color:#e6db74"&gt;&amp;#34;Hello Linux!&amp;#34;&lt;/span&gt; &amp;gt; file1.txt
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;echo &lt;span style="color:#e6db74"&gt;&amp;#34;This is file2&amp;#34;&lt;/span&gt; &amp;gt; file2.txt
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;echo &lt;span style="color:#e6db74"&gt;&amp;#34;Error: test log&amp;#34;&lt;/span&gt; &amp;gt; file3.log
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cat file1.txt file2.txt file3.log
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="图2-1 创建实验目录与测试文件" decoding="async" loading="lazy" src="../../images/exp2-1.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图2-1　创建实验目录与测试文件&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;图2-1 里，终端执行 &lt;code&gt;mkdir -p file_experiment/{dir1,dir2,dir3}&lt;/code&gt;，&lt;code&gt;ls -R&lt;/code&gt; 列出三个空目录；&lt;code&gt;touch&lt;/code&gt; 创建 file1.txt、file2.txt、file3.log，&lt;code&gt;echo&lt;/code&gt; 写入内容后 &lt;code&gt;cat&lt;/code&gt; 分别读出 Hello Linux!、This is file2、Error: test log。&lt;/p&gt;</description></item></channel></rss>
